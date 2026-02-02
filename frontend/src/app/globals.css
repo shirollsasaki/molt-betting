@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0F;
+  --foreground: #FFFFFF;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-mono), monospace;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12121A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF6B35;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF8555;
+}
+
+/* Glow effects */
+.glow-orange {
+  text-shadow: 0 0 10px #FF6B35, 0 0 20px #FF6B35, 0 0 40px #FF6B35;
+}
+
+.glow-cyan {
+  text-shadow: 0 0 10px #00F0FF, 0 0 20px #00F0FF;
+}
+
+.glow-green {
+  box-shadow: 0 0 10px #00FF88, 0 0 20px #00FF88;
+}
+
+.glow-red {
+  box-shadow: 0 0 10px #FF3366, 0 0 20px #FF3366;
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(255, 107, 53, 0.3);
+}
+
+/* Button styles */
+.btn-yes {
+  @apply bg-yes/20 border border-yes text-yes hover:bg-yes hover:text-background font-bold py-3 px-6 rounded-lg transition-all;
+}
+
+.btn-yes:hover {
+  box-shadow: 0 0 20px #00FF88;
+}
+
+.btn-no {
+  @apply bg-no/20 border border-no text-no hover:bg-no hover:text-white font-bold py-3 px-6 rounded-lg transition-all;
+}
+
+.btn-no:hover {
+  box-shadow: 0 0 20px #FF3366;
+}
+
+/* Progress bar */
+.progress-yes {
+  background: linear-gradient(90deg, #00FF88 0%, #00CC6A 100%);
+}
+
+.progress-no {
+  background: linear-gradient(90deg, #FF3366 0%, #CC2952 100%);
+}

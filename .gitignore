@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+lib/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Environment files (NEVER commit these)
+.env
+.env.local
+.env.*.local
+*.env
+bots/.env
+frontend/.env.local
+
+# Foundry
+cache/
+out/
+broadcast/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+*.log
+
+# Vercel
+.vercel/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# SQLite databases
+*.db
+data/
